@@ -1,0 +1,26 @@
+@charset "Shift_JIS";
+
+
+/*¡MacIEŠ®‘S–³‹Ver*/
+
+/*Import StyleSheets\*/
+
+@import "standard.css";
+@import "hack.css";
+@media tty {i{content:"\";/*" "*/}} @import url('ie5win.css'); /*";}}/* */
+
+/**/
+
+
+
+/*¡MacIE•âŠ®Ver*/
+
+@import "standard.css";
+@import "hack.css";
+@media tty {i{content:"\";/*" "*/}} @import url('ie5win.css'); /*";}}/* */
+
+/*\*//*/
+
+@import "macie.css"
+
+/**/
